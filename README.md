@@ -1,13 +1,5 @@
 <div align="center">
-  <div align="center">
-     <h1>bran</h1>
-      <img src="https://raw.githubusercontent.com/brann-dev/assets/main/zero-slash.gif" alt="Banner" /> 
-  </div>
+<a href="https://github.com/brann-dev?tab=repositories&sort=stargazers"><img src="./profile.svg" width="860" alt="bran: full-stack developer in Rust, TypeScript, Python and Solidity, into onchain trading and AI tools. Projects: trading-platform, dungeondraft-mcp, wallet-tools. A bar chart of contributions over the last year." /></a>
 
-  
-  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00FF00&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;AI+=+<3;DeFi+🧧🤑💰;Unicorns+🦄)](https://git.io/typing-svg)
-  
-  <div align="center">
-    <img src="https://skillicons.dev/icons?i=nextjs,react,typescript,javascript,rust,nodejs,python,solidity&perline=8" />
-  </div>
+<sub><a href="https://github.com/brann-dev/trading-platform">trading-platform</a> · <a href="https://github.com/brann-dev/dungeondraft-mcp">dungeondraft-mcp</a> · <a href="https://github.com/brann-dev/wallet-tools">wallet-tools</a></sub>
 </div>

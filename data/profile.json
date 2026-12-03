@@ -1,0 +1,97 @@
+{
+ "fetched": "2026-12-02",
+ "since": "2018",
+ "followers": 6,
+ "public_repos": 8,
+ "stars": 25,
+ "contributions": 427,
+ "weeks": [
+  29,
+  18,
+  11,
+  0,
+  11,
+  12,
+  7,
+  7,
+  17,
+  4,
+  2,
+  0,
+  3,
+  1,
+  1,
+  0,
+  6,
+  1,
+  15,
+  1,
+  0,
+  1,
+  0,
+  3,
+  3,
+  0,
+  0,
+  6,
+  35,
+  2,
+  1,
+  9,
+  5,
+  0,
+  9,
+  23,
+  29,
+  0,
+  0,
+  5,
+  2,
+  0,
+  3,
+  4,
+  0,
+  10,
+  1,
+  10,
+  8,
+  54,
+  35,
+  18,
+  5
+ ],
+ "repos": {
+  "blender": {
+   "stars": 0,
+   "language": null
+  },
+  "assets": {
+   "stars": 0,
+   "language": null
+  },
+  "trading-platform": {
+   "stars": 16,
+   "language": "Rust"
+  },
+  "nillion": {
+   "stars": 0,
+   "language": "TypeScript"
+  },
+  "wallet-tools": {
+   "stars": 1,
+   "language": "Rust"
+  },
+  "brann-dev": {
+   "stars": 0,
+   "language": null
+  },
+  "dungeondraft-mcp": {
+   "stars": 8,
+   "language": "Python"
+  },
+  "ros_ws": {
+   "stars": 0,
+   "language": "C++"
+  }
+ }
+}
