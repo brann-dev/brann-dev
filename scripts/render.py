@@ -19,7 +19,6 @@ ABOUT = [
 PROJECTS = [  # (repo, one line); shown by live star count
     ("trading-platform", "Solana DEX and Hyperliquid trading services"),
     ("dungeondraft-mcp", "lets Claude build maps in a running Dungeondraft"),
-    ("wallet-tools", "Solana wallet CLI with encrypted mnemonics"),
 ]
 # ---------------------------------------------------------------------------
 
