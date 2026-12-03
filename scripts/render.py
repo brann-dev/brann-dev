@@ -12,8 +12,9 @@ import os
 ABOUT = [
     ("role", "full-stack developer"),
     ("langs", "Rust · TypeScript · Python · Solidity"),
-    ("web", "Next.js, React, TanStack"),
-    ("into", "onchain trading, AI tools that drive real apps"),
+    ("believe", "decentralize everything, AI = <3"),
+    ("into", "decentralization, local AI, robots"),
+    ("also", "onchain trading, gardening"),
 ]
 PROJECTS = [  # (repo, one line); shown by live star count
     ("trading-platform", "Solana DEX and Hyperliquid trading services"),
@@ -108,7 +109,7 @@ def main():
            f'<text x="{ix}" y="{y + 54}" fill="{DIM}">{"-" * 15}</text></g>')
     for i, (k, v) in enumerate(rows):
         T.line(f'<g><text x="{ix}" y="{y + 78 + i * 21}" xml:space="preserve">'
-               f'<tspan fill="{MID}">{k.ljust(7)}</tspan><tspan fill="{G}">{esc(v)}</tspan></text></g>')
+               f'<tspan fill="{MID}">{k.ljust(9)}</tspan><tspan fill="{G}">{esc(v)}</tspan></text></g>')
     y += 78 + len(rows) * 21 + 22
 
     # projects
