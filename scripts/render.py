@@ -13,7 +13,7 @@ ABOUT = [
     ("role", "full-stack developer"),
     ("langs", "Rust · TypeScript · Python · Solidity"),
     ("believe", "decentralize everything, AI = <3"),
-    ("into", "decentralization, local AI, robots"),
+    ("into", "local AI, robots"),
     ("also", "onchain trading, gardening"),
 ]
 PROJECTS = [  # (repo, one line); shown by live star count
