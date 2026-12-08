@@ -1,9 +1,9 @@
 {
- "fetched": "2026-12-07",
+ "fetched": "2026-12-08",
  "since": "2018",
  "followers": 6,
  "public_repos": 8,
- "stars": 25,
+ "stars": 26,
  "contributions": 403,
  "weeks": [
   18,
@@ -86,7 +86,7 @@
    "language": "Python"
   },
   "dungeondraft-mcp": {
-   "stars": 8,
+   "stars": 9,
    "language": "Python"
   },
   "ros_ws": {
